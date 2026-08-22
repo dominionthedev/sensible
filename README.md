@@ -5,7 +5,7 @@ Simple, ergonomic helpers for everyday Go: `Result` / `Option` types, fluent cha
 ## Install
 
 ```bash
-go get github.com/dominionthedev/sensible
+go get github.com/dominionthedev/sensible@v0.0.1
 ```
 
 ## Packages
